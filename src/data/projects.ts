@@ -7,73 +7,70 @@ export interface Project {
   technologies: string[];
   liveUrl: string;
   githubUrl?: string;
+  image?: string;
   featured: boolean;
 }
 
 export const projects: Project[] = [
-  
-
-  {
-    id: "agentverse",
-    number: "02",
-    title: "AgentVerse",
-    category: "AGENTIC AI",
+    {
+    id: "formy",
+    number: "11",
+    title: "Formy",
+    category: "WEB APPLICATION",
     description:
-      "An AI-focused application exploring intelligent agents, LLM-powered workflows and modern AI interactions.",
+      "Modern web application focused on creating a clean and interactive user experience around forms and digital workflows.",
     technologies: [
       "React",
-      "Node.js",
-      "AI Agents",
-      "LLM",
-      "REST APIs",
+      "JavaScript",
+      "Vite",
+      "Tailwind CSS",
     ],
-    liveUrl: "https://agent-verse-teal.vercel.app/",
+    liveUrl: "https://formy-m5bu-psi.vercel.app/",
+    image: "/projects/formy.png",
     featured: true,
   },
-
-  {
-    id: "lead-generator",
-    number: "03",
-    title: "Lead Generator",
-    category: "AI × AUTOMATION",
-    description:
-      "An intelligent lead-generation application designed to streamline prospect discovery and automate parts of the lead workflow.",
-    technologies: [
-      "React",
-      "Node.js",
-      "Express.js",
-      "AI",
-      "REST APIs",
-    ],
-    liveUrl: "https://lead-generator-self-pi.vercel.app/login",
-    featured: true,
-  },
-
-  {
+   {
     id: "pdf-summarizer",
-    number: "04",
+    number: "09",
     title: "AI PDF Summarizer",
     category: "GENERATIVE AI",
     description:
-      "An AI-powered application for extracting and summarizing important information from lengthy PDF documents.",
+      "AI-powered application that analyzes uploaded PDF documents and generates useful summaries from their content.",
     technologies: [
       "Python",
       "Streamlit",
+      "Groq API",
       "LLM",
-      "PDF Processing",
       "Generative AI",
     ],
     liveUrl: "https://fvphysmdf82nawvpfurbvv.streamlit.app/",
+    image: "/projects/pdf-summarizer.png",
     featured: true,
   },
-
-  {
+   {
+    id: "diff",
+    number: "03",
+    title: "Diff",
+    category: "DEVELOPER TOOL",
+    description:
+      "A modern web-based comparison tool designed to make differences between content clear, visual and easy to understand.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://diff-frontend-two.vercel.app/",
+    image: "/projects/diff.png",
+    featured: true,
+  },
+   {
     id: "career-coach",
-    number: "05",
+    number: "10",
     title: "Career Coach",
     category: "AI × CAREER",
     description:
-      "An AI-powered career assistant designed to provide users with career guidance and personalized recommendations.",
+      "AI-powered career assistance platform designed to help users explore career-related guidance and improve their professional journey.",
     technologies: [
       "Python",
       "Streamlit",
@@ -82,100 +79,149 @@ export const projects: Project[] = [
     ],
     liveUrl:
       "https://carrer-coach-bucjw5u4fu7zqtwlnyrszw.streamlit.app/",
+    image: "/projects/career-coach.png",
     featured: true,
   },
 
-  {
-    id: "formy",
-    number: "06",
-    title: "Formy",
-    category: "WEB APPLICATION",
-    description:
-      "A modern web application focused on a clean, responsive and interactive digital experience.",
-    technologies: [
-      "React",
-      "JavaScript",
-      "Responsive Design",
-      "Web APIs",
-    ],
-    liveUrl: "https://formy-m5bu-psi.vercel.app/",
-    featured: true,
-  },
-
-  {
-    id: "siteguide",
-    number: "07",
-    title: "SiteGuide",
-    category: "AI × CONSTRUCTION",
-    description:
-      "An AI-powered construction copilot that unifies estimation, scheduling, analytics and intelligent workflows into one platform.",
-    technologies: [
-      "MongoDB",
-      "Express.js",
-      "React.js",
-      "Node.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "REST APIs",
-    ],
-    liveUrl: "https://site-guide-rho.vercel.app/",
-    featured: false,
-  },
 
   {
     id: "boardly",
-    number: "08",
+    number: "02",
     title: "Boardly",
     category: "REAL-TIME COLLABORATION",
     description:
-      "A real-time collaborative whiteboard supporting synchronized canvas state and multi-user collaboration.",
-    technologies: [
-      "MongoDB",
-      "Express.js",
-      "React.js",
-      "Node.js",
-      "Socket.io",
-      "WebSockets",
-      "FastAPI",
-    ],
-    liveUrl: "https://boardly-72mj.onrender.com/",
-    featured: false,
-  },
-
-  {
-    id: "diffx",
-    number: "09",
-    title: "DiffX",
-    category: "AI DEVELOPER TOOL",
-    description:
-      "An AI-powered Git diff review platform providing code explanation, commit message generation and automated developer workflows.",
-    technologies: [
-      "React.js",
-      "Node.js",
-      "Express.js",
-      "TypeScript",
-      "OpenAI API",
-      "WebSockets",
-      "Tailwind CSS",
-    ],
-    liveUrl: "https://diff-frontend-two.vercel.app/",
-    featured: false,
-  },
-  {
-    id: "heartlink",
-    number: "01",
-    title: "HeartLink",
-    category: "FULL-STACK APPLICATION",
-    description:
-      "A deployed web application built with a modern full-stack architecture and an interactive user experience.",
+      "Real-time collaborative whiteboard application with synchronized canvas state, multi-user collaboration and live communication.",
     technologies: [
       "React",
       "Node.js",
-      "Express.js",
+      "Express",
       "MongoDB",
-      "REST APIs",
+      "Socket.io",
+      "WebSockets",
     ],
-    liveUrl: "https://heartlink-phi.vercel.app/",
+    liveUrl: "https://boardly-72mj.onrender.com/",
+    image: "/projects/boardly.png",
     featured: true,
   },
+  
+
+ 
+
+  {
+    id: "flavours",
+    number: "04",
+    title: "Flavours",
+    category: "FOOD × E-COMMERCE",
+    description:
+      "A modern food-focused web application with an interactive interface designed around discovering and exploring products.",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://flavours-jade.vercel.app/",
+    image: "/projects/flavours.png",
+    featured: true,
+  },
+
+  {
+    id: "estate",
+    number: "05",
+    title: "Estate",
+    category: "REAL ESTATE",
+    description:
+      "Modern real-estate platform designed for browsing and exploring property listings through a clean responsive interface.",
+    technologies: [
+      "React",
+      "JavaScript",
+      "Vite",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://estate-puce-iota.vercel.app/",
+    image: "/projects/estate.png",
+    featured: true,
+  },
+
+ 
+
+  {
+    id: "agentverse",
+    number: "07",
+    title: "AgentVerse",
+    category: "AGENTIC AI",
+    description:
+      "AI agent platform bringing customizable intelligent agents and conversational experiences together in a modern web interface.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "AI",
+      "LLM",
+      "Vite",
+    ],
+    liveUrl: "https://agent-verse-teal.vercel.app/",
+    image: "/projects/agentverse.png",
+    featured: true,
+  },
+
+  {
+    id: "lead-generator",
+    number: "08",
+    title: "Lead Generator",
+    category: "AI × AUTOMATION",
+    description:
+      "Lead generation application designed to streamline the process of discovering and managing potential business leads.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "AI",
+      "REST API",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://lead-generator-self-pi.vercel.app/login",
+    image: "/projects/lead-generator.png",
+    featured: true,
+  },
+
+ 
+
+ 
+  {
+    id: "siteguide",
+    number: "01",
+    title: "SiteGuide",
+    category: "AI × CONSTRUCTION",
+    description:
+      "AI-powered construction copilot combining estimation, scheduling, analytics and intelligent workflows into one full-stack platform.",
+    technologies: [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "TypeScript",
+      "Tailwind",
+    ],
+    liveUrl: "https://site-guide-rho.vercel.app/",
+    image: "/projects/siteguide.png",
+    featured: true,
+  },
+ {
+    id: "heartlink",
+    number: "06",
+    title: "HeartLink",
+    category: "AI × HEALTHCARE",
+    description:
+      "A healthcare-focused platform designed to support longitudinal patient information and provide useful context for care teams.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "AI",
+      "REST API",
+      "Tailwind CSS",
+    ],
+    liveUrl: "https://heartlink-phi.vercel.app/",
+    image: "/projects/heartlink.png",
+    featured: true,
+  },
+
 ];
